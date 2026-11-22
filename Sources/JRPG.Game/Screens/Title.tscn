@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://0e1bnnhy1toe"]
+
+[ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Views/BackgroundView.tscn" id="1_38ycb"]
+
+[node name="Title" type="Node" unique_id=2115248377]
+
+[node name="Background" parent="." unique_id=567353751 instance=ExtResource("1_38ycb")]
+ColourName = 6

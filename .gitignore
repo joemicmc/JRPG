@@ -1,0 +1,12 @@
+/**/bin
+/**/obj
+/**/AppBundle
+/**/Build
+
+/**/.godot
+/**/.vs
+/**/.github
+
+/Sources/Packages
+Sources/JRPG.Game.Web/wwwroot/Splash.png
+

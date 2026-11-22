@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cvv80xlgblg2a"]
+
+[ext_resource type="Script" uid="uid://i0ffl6he2lwv" path="res://Views/BackgroundView.cs" id="1_wbcuy"]
+
+[node name="Background" type="Control" unique_id=567353751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wbcuy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=765028725]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

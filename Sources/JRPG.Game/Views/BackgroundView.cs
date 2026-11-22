@@ -1,0 +1,35 @@
+using Godot;
+using JRPG.Game.Data;
+
+namespace JRPG.Game.Views;
+
+[Tool]
+public partial class BackgroundView : Control
+{
+	private ColourName _colourName = ColourName.Black;
+
+	[Export]
+	public ColourName ColourName
+	{
+		get => _colourName;
+		set
+		{
+			_colourName = value;
+
+			if (IsNodeReady())
+			{
+				SetColour();
+			}
+		}
+	}
+
+	public override void _Ready()
+	{
+		SetColour();
+	}
+
+	private void SetColour()
+	{
+		GetNode<ColorRect>("%ColorRect").Color = Colour.FromName(_colourName);
+	}
+}

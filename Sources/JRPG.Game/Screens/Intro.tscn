@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c337pqw13eq08"]
+
+[ext_resource type="Script" uid="uid://drrdark8cqhb2" path="res://Screens/Intro.cs" id="1_rau28"]
+[ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Views/BackgroundView.tscn" id="2_8ytrl"]
+[ext_resource type="PackedScene" uid="uid://s333xkrxdrx4" path="res://Views/ImageView.tscn" id="3_omrn2"]
+[ext_resource type="PackedScene" uid="uid://fd7yut3mxy52" path="res://Views/TextView.tscn" id="3_uma4e"]
+
+[node name="Intro" type="Node" unique_id=747822209]
+script = ExtResource("1_rau28")
+
+[node name="View" type="Control" parent="." unique_id=324300885]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Background" parent="View" unique_id=567353751 instance=ExtResource("2_8ytrl")]
+layout_mode = 1
+
+[node name="SplashImage" parent="View" unique_id=866411677 instance=ExtResource("3_omrn2")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="CompanyText" parent="View" unique_id=718688446 instance=ExtResource("3_uma4e")]
+unique_name_in_owner = true
+position = Vector2(100, -5)

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://s333xkrxdrx4"]
+
+[ext_resource type="Script" uid="uid://bewxc7ykqxjyi" path="res://Views/ImageView.cs" id="1_uph1y"]
+[ext_resource type="Texture2D" uid="uid://chry00ixvq45p" path="res://Content/Textures/Splash.png" id="2_nnop2"]
+
+[node name="Image" type="Control" unique_id=866411677]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uph1y")
+Texture = ExtResource("2_nnop2")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=193478853]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_nnop2")
