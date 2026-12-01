@@ -1,4 +1,4 @@
-namespace JRPG.Core.Data;
+namespace JRPG.Godot.Data;
 
 public readonly record struct Colour
 {

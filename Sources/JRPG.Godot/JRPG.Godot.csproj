@@ -15,12 +15,17 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\JRPG.Content\JRPG.Content.csproj" />
-		<ProjectReference Include="..\JRPG.Core\JRPG.Core.csproj" />
-		<ProjectReference Include="..\JRPG\JRPG.csproj" />
-	</ItemGroup>
-
-	<ItemGroup>
+		<Content Include="Content\Fonts\RPG.ttf" />
+		<Content Include="Content\Icon.svg" />
+		<Content Include="Content\Music\Title.wav" />
+		<Content Include="Content\Sounds\Glitch.wav" />
+		<Content Include="Content\Sounds\Success.wav" />
+		<Content Include="Content\Textures\BackgroundClouds.png" />
+		<Content Include="Content\Textures\Battle.png" />
+		<Content Include="Content\Textures\ForegroundClouds.png" />
+		<Content Include="Content\Textures\PressStart.png" />
+		<Content Include="Content\Textures\Splash.png" />
+		<Content Include="Content\Textures\Title.png" />
 		<Content Include="global.json" />
 		<Content Include="Properties\launchSettings.json" />
 	</ItemGroup>
