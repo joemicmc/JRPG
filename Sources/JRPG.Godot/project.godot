@@ -17,6 +17,10 @@ boot_splash/use_filter=false
 boot_splash/image="res://Content/Textures/Splash.png"
 config/icon="res://Content/Icon.svg"
 
+[autoload]
+
+AudioManager="*res://AudioManager.cs"
+
 [display]
 
 window/size/viewport_width=200

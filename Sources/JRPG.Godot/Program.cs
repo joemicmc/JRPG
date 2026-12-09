@@ -5,9 +5,9 @@ namespace JRPG.Godot;
 
 public partial class Program : Node
 {
-	public override async void _Ready()
+	public override void _EnterTree()
 	{
-		base._Ready();
+		base._EnterTree();
 
 		if (!Trace.Listeners
 			.OfType<DefaultTraceListener>()

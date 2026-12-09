@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://632tc6cbshj3"]
 
 [ext_resource type="Script" uid="uid://cm2geh5g0pjjn" path="res://Program.cs" id="1_8ev6y"]
+[ext_resource type="PackedScene" uid="uid://c337pqw13eq08" path="res://Screens/Intro.tscn" id="2_1aumd"]
 
-[node name="Program" type="Node2D" unique_id=1573656219]
+[node name="Program" type="Node" unique_id=1447508558]
 script = ExtResource("1_8ev6y")
+
+[node name="Intro" parent="." unique_id=747822209 instance=ExtResource("2_1aumd")]

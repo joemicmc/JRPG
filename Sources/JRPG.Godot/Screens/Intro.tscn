@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c337pqw13eq08"]
+
+[ext_resource type="Texture2D" uid="uid://chry00ixvq45p" path="res://Content/Textures/Splash.png" id="1_jev7y"]
+[ext_resource type="Script" uid="uid://drrdark8cqhb2" path="res://Screens/Intro.cs" id="1_rau28"]
+[ext_resource type="Script" uid="uid://obdee4taf2ae" path="res://Controls/ColourRect.cs" id="2_8ytrl"]
+
+[node name="Intro" type="Node" unique_id=747822209]
+script = ExtResource("1_rau28")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1798900155]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("2_8ytrl")
+metadata/_custom_type_script = "uid://obdee4taf2ae"
+
+[node name="Splash" type="TextureRect" parent="." unique_id=1300723621]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_jev7y")
