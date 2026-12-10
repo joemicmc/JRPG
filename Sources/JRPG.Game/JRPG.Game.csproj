@@ -36,20 +36,19 @@
 		<None Include="Program.tscn" />
 		<None Include="project.godot" />
 		<None Include="Screens\Intro.tscn" />
-		<None Include="Shaders\NesPalette.gdshader" />
 	</ItemGroup>
 
 	<!-- added by the 2dog tool: properties 2dog hosts need that were not already set -->
 	<PropertyGroup>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<DefineConstants>$(DefineConstants);LIBGODOT_ENABLED</DefineConstants>
-		<DefaultItemExcludes>$(DefaultItemExcludes);JRPG.Godot.Web/**</DefaultItemExcludes>
+		<DefaultItemExcludes>$(DefaultItemExcludes);JRPG.Game.Web/**</DefaultItemExcludes>
 	</PropertyGroup>
 
 	<!-- added by the 2dog tool: compiles the web bootstrap (in the web host folder) into this game assembly -->
 	<ItemGroup>
-		<Compile Include="../JRPG.Godot.Web/TwoDogWebBoot.cs" Condition="Exists('$(MSBuildThisFileDirectory)../JRPG.Godot.Web/TwoDogWebBoot.cs')" />
-		<Compile Include="../JRPG.Godot.Web/Main.cs" Condition="Exists('$(MSBuildThisFileDirectory)../JRPG.Godot.Web/Main.cs')" />
+		<Compile Include="../JRPG.Game.Web/TwoDogWebBoot.cs" Condition="Exists('$(MSBuildThisFileDirectory)../JRPG.Game.Web/TwoDogWebBoot.cs')" />
+		<Compile Include="../JRPG.Game.Web/Main.cs" Condition="Exists('$(MSBuildThisFileDirectory)../JRPG.Game.Web/Main.cs')" />
 	</ItemGroup>
 	<ItemGroup>
 	  <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
@@ -58,7 +57,6 @@
 	  <ProjectReference Include="..\JRPG.Core\JRPG.Core.csproj" />
 	</ItemGroup>
 	<ItemGroup>
-	  <Folder Include="Effects\" />
 	  <Folder Include="Views\" />
 	</ItemGroup>
 

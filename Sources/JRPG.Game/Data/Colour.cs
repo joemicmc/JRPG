@@ -1,6 +1,6 @@
 using Godot;
 
-namespace JRPG.Godot.Data;
+namespace JRPG.Game.Data;
 
 public static class Colour
 {

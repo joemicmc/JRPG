@@ -1,7 +1,7 @@
 using Godot;
-using JRPG.Godot.Data;
+using JRPG.Game.Data;
 
-namespace JRPG.Godot.Controls;
+namespace JRPG.Game.Controls;
 
 [Tool]
 [GlobalClass]

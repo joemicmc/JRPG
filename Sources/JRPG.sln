@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.9.12120.119
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JRPG.Godot", "JRPG.Godot\JRPG.Godot.csproj", "{2B6DAD4F-0AD7-16DC-B3DE-FD0DA28F6B3D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JRPG.Game", "JRPG.Game\JRPG.Game.csproj", "{2B6DAD4F-0AD7-16DC-B3DE-FD0DA28F6B3D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JRPG.Godot.Web", "JRPG.Godot.Web\JRPG.Godot.Web.csproj", "{FE124143-AC13-6FD1-1389-F327CDDD0EC3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JRPG.Game.Web", "JRPG.Game.Web\JRPG.Game.Web.csproj", "{FE124143-AC13-6FD1-1389-F327CDDD0EC3}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{297111AA-17A4-4275-A0FF-56ECF0D90F16}"
 	ProjectSection(SolutionItems) = preProject

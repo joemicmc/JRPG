@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using Godot;
 
-namespace JRPG.Godot;
+namespace JRPG.Game;
 
 public partial class Program : Node
 {

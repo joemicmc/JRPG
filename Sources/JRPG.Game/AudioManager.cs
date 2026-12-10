@@ -1,11 +1,12 @@
 using Godot;
 
-namespace JRPG.Godot;
+namespace JRPG.Game;
 
 public partial class AudioManager : Node
 {
-	private AudioStreamPlayer _glitchSfx;
 	private bool _hasUserGesture;
+
+	private AudioStreamPlayer _glitchSfx;
 
 	public static AudioManager Instance { get; private set; }
 

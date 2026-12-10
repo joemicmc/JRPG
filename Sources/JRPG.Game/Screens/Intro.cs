@@ -1,7 +1,7 @@
 using Godot;
-using JRPG.Godot.Data;
+using JRPG.Game.Data;
 
-namespace JRPG.Godot.Screens;
+namespace JRPG.Game.Screens;
 
 public partial class Intro : Node
 {

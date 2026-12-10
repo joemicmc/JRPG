@@ -1,4 +1,4 @@
-namespace JRPG.Godot.Data;
+namespace JRPG.Game.Data;
 
 public enum ColourName
 {

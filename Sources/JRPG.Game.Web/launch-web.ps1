@@ -8,7 +8,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $url = "http://localhost:$Port/"
 
-dotnet publish JRPG.Godot.Web.csproj -c $Configuration
+dotnet publish JRPG.Game.Web.csproj
 if ($LASTEXITCODE -ne 0) {
 	exit $LASTEXITCODE
 }

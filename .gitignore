@@ -5,6 +5,8 @@
 
 /**/.godot
 /**/.vs
+/**/.github
 
 /Sources/Packages
-Sources/JRPG.Godot.Web/wwwroot/Splash.png
+Sources/JRPG.Game.Web/wwwroot/Splash.png
+
