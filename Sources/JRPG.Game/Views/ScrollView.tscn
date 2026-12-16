@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://chagc3qmwj77k"]
+
+[ext_resource type="Script" uid="uid://bi2k5vdipawly" path="res://Views/ScrollView.cs" id="1_ey8aj"]
+
+[node name="ScrollView" type="Node2D" unique_id=574540968]
+script = ExtResource("1_ey8aj")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1982628641]
+unique_name_in_owner = true
+repeat_size = Vector2(160, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1451629962]
+unique_name_in_owner = true

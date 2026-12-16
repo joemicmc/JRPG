@@ -20,11 +20,11 @@ public partial class Intro : Node
 
 		this.Publish(new PlaySound { Name = "Glitch" });
 
-		await _splashImage.GlitchAsync();
+		await _splashImage.GlitchAsync(0.2);
 
 		_splashImage.Hide();
 
-		await _companyText.CentreAsync();
+		await _companyText.CentreAsync(2.0);
 
 		this.Publish(new PlaySound { Name = "Success" });
 

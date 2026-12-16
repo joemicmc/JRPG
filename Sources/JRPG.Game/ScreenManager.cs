@@ -6,28 +6,35 @@ namespace JRPG.Game;
 
 public partial class ScreenManager : Node
 {
-	private Node _currentScreen;
-
 	public override void _Ready()
 	{
-		_currentScreen = LoadScreen("Intro");
-		AddChild(_currentScreen);
-
 		this.Subscribe<ChangeScreen>(OnChangeScreen);
-	}
-
-	private static Node LoadScreen(string screenName)
-	{
-		return GD.Load<PackedScene>($"res://Screens/{screenName}.tscn")
-			.Instantiate<Node>();
 	}
 
 	private void OnChangeScreen(ChangeScreen changeScreen)
 	{
-		RemoveChild(_currentScreen);
-		_currentScreen.QueueFree();
+		Callable.From(() => SwitchScreen(changeScreen.Name))
+			.CallDeferred();
+	}
 
-		_currentScreen = LoadScreen(changeScreen.Name);
-		AddChild(_currentScreen);
+	private void SwitchScreen(string screenName)
+	{
+		var path = $"res://Screens/{screenName}.tscn";
+		var scene = GD.Load<PackedScene>(path);
+
+		if (scene == null)
+		{
+			GD.PushError($"Failed to load screen '{path}'.");
+			return;
+		}
+
+		var nextScreen = scene.Instantiate();
+		var tree = GetTree();
+		var previousScreen = tree.CurrentScene;
+
+		tree.Root.AddChild(nextScreen);
+		tree.CurrentScene = nextScreen;
+
+		previousScreen?.QueueFree();
 	}
 }

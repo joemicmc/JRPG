@@ -1,8 +1,64 @@
 [gd_scene format=3 uid="uid://0e1bnnhy1toe"]
 
 [ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Views/BackgroundView.tscn" id="1_38ycb"]
+[ext_resource type="Script" uid="uid://s10dftaw22by" path="res://Screens/Title.cs" id="1_title"]
+[ext_resource type="PackedScene" uid="uid://s333xkrxdrx4" path="res://Views/ImageView.tscn" id="2_wjof2"]
+[ext_resource type="Texture2D" uid="uid://bach0slco2xyx" path="res://Content/Textures/Title.png" id="3_m4q55"]
+[ext_resource type="PackedScene" uid="uid://chagc3qmwj77k" path="res://Views/ScrollView.tscn" id="4_vtb1w"]
+[ext_resource type="Texture2D" uid="uid://cha6qlfsddbbs" path="res://Content/Textures/BackgroundClouds.png" id="5_htj5u"]
+[ext_resource type="Texture2D" uid="uid://dnspu0nawg6ne" path="res://Content/Textures/ForegroundClouds.png" id="6_k5kd1"]
+[ext_resource type="Texture2D" uid="uid://dt8idr2ov36lg" path="res://Content/Textures/PressStart.png" id="7_r2aqb"]
 
 [node name="Title" type="Node" unique_id=2115248377]
+script = ExtResource("1_title")
 
-[node name="Background" parent="." unique_id=567353751 instance=ExtResource("1_38ycb")]
+[node name="View" type="Control" parent="." unique_id=2030397798]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" parent="View" unique_id=567353751 instance=ExtResource("1_38ycb")]
+unique_name_in_owner = true
+layout_mode = 1
 ColourName = 6
+
+[node name="TitleImage" parent="View" unique_id=866411677 instance=ExtResource("2_wjof2")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = -24.0
+offset_bottom = -24.0
+Texture = ExtResource("3_m4q55")
+
+[node name="BackgroundCloudsScroll" parent="View" unique_id=574540968 instance=ExtResource("4_vtb1w")]
+unique_name_in_owner = true
+Texture = ExtResource("5_htj5u")
+SpriteY = 150.0
+ScrollSpeed = Vector2(14, 0)
+
+[node name="ForegroundCloudsScroll" parent="View" unique_id=1944316767 instance=ExtResource("4_vtb1w")]
+unique_name_in_owner = true
+Texture = ExtResource("6_k5kd1")
+SpriteY = 150.0
+ScrollSpeed = Vector2(28, 0)
+
+[node name="PressStartImage" parent="View" unique_id=1550242365 instance=ExtResource("2_wjof2")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = 68.0
+offset_bottom = 68.0
+Texture = ExtResource("7_r2aqb")

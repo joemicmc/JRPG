@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="JRPG.Game"
-run/main_scene="uid://632tc6cbshj3"
+run/main_scene="uid://c337pqw13eq08"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 boot_splash/use_filter=false
 boot_splash/image="res://Content/Textures/Splash.png"
@@ -19,6 +19,7 @@ config/icon="res://Content/Icon.svg"
 
 [autoload]
 
+TraceInitializer="*res://TraceInitializer.cs"
 EventBus="*res://EventBus.cs"
 AudioManager="*res://AudioManager.cs"
 ScreenManager="*res://ScreenManager.cs"

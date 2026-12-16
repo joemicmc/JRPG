@@ -9,6 +9,7 @@
 script = ExtResource("1_rau28")
 
 [node name="View" type="Control" parent="." unique_id=324300885]
+unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,6 +20,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 
 [node name="Background" parent="View" unique_id=567353751 instance=ExtResource("2_8ytrl")]
+unique_name_in_owner = true
 layout_mode = 1
 
 [node name="SplashImage" parent="View" unique_id=866411677 instance=ExtResource("3_omrn2")]

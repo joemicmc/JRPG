@@ -3,7 +3,7 @@ using Godot;
 
 namespace JRPG.Game;
 
-public partial class Program : Node
+public partial class TraceInitializer : Node
 {
 	public override void _EnterTree()
 	{
