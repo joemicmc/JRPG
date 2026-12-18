@@ -1,10 +1,10 @@
 using Godot;
 
-namespace JRPG.Game.Views;
+namespace JRPG.Game.Views.World;
 
 [Tool]
-[GlobalClass]
-public partial class ScrollView : Node2D
+[Icon("res://Content/Icons/Scroll.svg")]
+public partial class Scroll : Node2D
 {
 	private Texture2D _texture;
 

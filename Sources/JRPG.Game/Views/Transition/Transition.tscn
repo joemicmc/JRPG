@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b2i38gkxnrbc5"]
+
+[ext_resource type="Script" uid="uid://cvlejj6k8gsxs" path="res://Views/Transition/Transition.cs" id="1_eoyu3"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_y7bpm"]
+blend_mode = 3
+
+[node name="Transition" type="CanvasLayer" unique_id=484687871]
+script = ExtResource("1_eoyu3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1823350552]
+unique_name_in_owner = true
+material = SubResource("CanvasItemMaterial_y7bpm")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

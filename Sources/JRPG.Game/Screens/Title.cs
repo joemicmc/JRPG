@@ -1,21 +1,22 @@
 using Godot;
 using JRPG.Game.Extensions;
-using JRPG.Game.Views;
+using JRPG.Game.Views.Transition;
+using JRPG.Game.Views.UI;
 
 namespace JRPG.Game.Screens;
 
 public partial class Title : Node
 {
-	private Control _view;
+	private Transition _transition;
 
-	private ImageView _pressStart;
+	private Sprite _pressStart;
 
 	public override async void _Ready()
 	{
-		_view = GetNode<Control>("%View");
-		_pressStart = GetNode<ImageView>("%PressStartImage");
+		_transition = GetNode<Transition>("%Transition");
+		_pressStart = GetNode<Sprite>("%PressStart");
 
-		await _view.FadeToColoursAsync(1.0);
+		await _transition.FadeToColoursAsync(1.0);
 
 		await this.WaitAsync(1.0);
 

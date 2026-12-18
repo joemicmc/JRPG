@@ -1,10 +1,10 @@
 using Godot;
 
-namespace JRPG.Game.Views;
+namespace JRPG.Game.Views.UI;
 
 [Tool]
-[GlobalClass]
-public partial class ImageView : Control
+[Icon("res://Content/Icons/Sprite.svg")]
+public partial class Sprite : Control
 {
 	private Texture2D _texture;
 

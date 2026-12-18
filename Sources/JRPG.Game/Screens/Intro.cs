@@ -1,30 +1,31 @@
 using Godot;
 using JRPG.Game.Extensions;
 using JRPG.Game.Messages;
-using JRPG.Game.Views;
+using JRPG.Game.Views.UI;
+using JRPG.Game.Views.World;
 
 namespace JRPG.Game.Screens;
 
 public partial class Intro : Node
 {
-	private ImageView _splashImage;
+	private Sprite _splash;
 
-	private TextView _companyText;
+	private Text _company;
 
 	public override async void _Ready()
 	{
-		_splashImage = GetNode<ImageView>("%SplashImage");
-		_companyText = GetNode<TextView>("%CompanyText");
+		_splash = GetNode<Sprite>("%Splash");
+		_company = GetNode<Text>("%Company");
 
 		await this.WaitAsync(1);
 
 		this.Publish(new PlaySound { Name = "Glitch" });
 
-		await _splashImage.GlitchAsync(0.2);
+		await _splash.GlitchAsync(0.2);
 
-		_splashImage.Hide();
+		_splash.Hide();
 
-		await _companyText.CentreAsync(2.0);
+		await _company.CentreAsync(2.0);
 
 		this.Publish(new PlaySound { Name = "Success" });
 

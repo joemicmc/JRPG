@@ -1,10 +1,11 @@
 using Godot;
 using JRPG.Game.Data;
 
-namespace JRPG.Game.Views;
+namespace JRPG.Game.Views.Background;
 
 [Tool]
-public partial class BackgroundView : Control
+[Icon("res://Content/Icons/FillColour.svg")]
+public partial class FillColour : Control
 {
 	private ColourName _colourName = ColourName.Black;
 

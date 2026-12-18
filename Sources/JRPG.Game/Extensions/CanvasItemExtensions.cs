@@ -5,31 +5,6 @@ namespace JRPG.Game.Extensions;
 
 public static class CanvasItemExtensions
 {
-	public static async Task FadeToColoursAsync(this CanvasItem item, double duration)
-	{
-		var colours = new[] { Colour.Black, Colour.Blue, Colour.Magenta, Colour.Peach, Colour.White };
-		item.Modulate = colours[0];
-		var tween = item.CreateTween();
-		var interval = duration / ((colours.Length - 1) * 2);
-
-		for (var i = 1; i < colours.Length; i++)
-		{
-			var previous = colours[i - 1];
-			var colour = colours[i];
-			var midpoint = new Color(
-				(previous.R + colour.R) / 2,
-				(previous.G + colour.G) / 2,
-				(previous.B + colour.B) / 2,
-				(previous.A + colour.A) / 2);
-			tween.TweenInterval(interval);
-			tween.TweenCallback(Callable.From(() => item.Modulate = midpoint));
-			tween.TweenInterval(interval);
-			tween.TweenCallback(Callable.From(() => item.Modulate = colour));
-		}
-
-		await item.ToSignal(tween, Tween.SignalName.Finished);
-	}
-
 	public static async Task GlitchAsync(this CanvasItem item, double duration)
 	{
 		var origin = item.Get("position").AsVector2();

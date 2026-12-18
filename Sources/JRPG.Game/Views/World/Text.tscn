@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://fd7yut3mxy52"]
 
-[ext_resource type="Script" uid="uid://4mwe2ipsxviw" path="res://Views/TextView.cs" id="1_wjhe7"]
+[ext_resource type="Script" uid="uid://4mwe2ipsxviw" path="res://Views/World/Text.cs" id="1_wjhe7"]
 
 [node name="Text" type="Node2D" unique_id=718688446]
 script = ExtResource("1_wjhe7")
-Text = "@ 8-Bit Ape"
+Content = "@ 8-Bit Ape"
 
 [node name="Label" type="Label" parent="." unique_id=303251698]
 unique_name_in_owner = true
