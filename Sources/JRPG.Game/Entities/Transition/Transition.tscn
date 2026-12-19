@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b2i38gkxnrbc5"]
 
-[ext_resource type="Script" uid="uid://cvlejj6k8gsxs" path="res://Views/Transition/Transition.cs" id="1_eoyu3"]
+[ext_resource type="Script" uid="uid://cvlejj6k8gsxs" path="res://Entities/Transition/Transition.cs" id="1_eoyu3"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_y7bpm"]
 blend_mode = 3

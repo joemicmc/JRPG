@@ -1,6 +1,6 @@
 using Godot;
 
-namespace JRPG.Game.Views.UI;
+namespace JRPG.Game.Entities.UI;
 
 [Tool]
 [Icon("res://Content/Icons/Sprite.svg")]

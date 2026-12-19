@@ -1,6 +1,6 @@
 using Godot;
 
-namespace JRPG.Game.Views.World;
+namespace JRPG.Game.Entities.World;
 
 [Tool]
 [Icon("res://Content/Icons/Scroll.svg")]

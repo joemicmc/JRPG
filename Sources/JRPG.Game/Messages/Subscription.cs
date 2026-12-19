@@ -1,6 +1,6 @@
 using Godot;
 
-namespace JRPG.Game;
+namespace JRPG.Game.Messages;
 
 internal readonly struct Subscription
 {

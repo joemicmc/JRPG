@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://da3wjg6i5ifth"]
 
-[ext_resource type="Script" path="res://Views/World/World.cs" id="1_worldscr"]
+[ext_resource type="Script" path="res://Entities/World/World.cs" id="1_worldscr"]
 
 [node name="World" type="Node2D" unique_id=1161894288]
 script = ExtResource("1_worldscr")

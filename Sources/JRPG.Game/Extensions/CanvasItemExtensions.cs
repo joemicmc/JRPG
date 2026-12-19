@@ -36,13 +36,15 @@ public static class CanvasItemExtensions
 
 	public static Tween Flash(this CanvasItem item, double duration)
 	{
+		item.Show();
+
 		var tween = item.CreateTween()
 			.SetLoops();
 
-		tween.TweenCallback(Callable.From(item.Show));
 		tween.TweenInterval(duration);
 		tween.TweenCallback(Callable.From(item.Hide));
 		tween.TweenInterval(duration);
+		tween.TweenCallback(Callable.From(item.Show));
 
 		return tween;
 	}

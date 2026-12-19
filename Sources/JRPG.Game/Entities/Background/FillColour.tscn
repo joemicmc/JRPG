@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cvv80xlgblg2a"]
 
-[ext_resource type="Script" uid="uid://i0ffl6he2lwv" path="res://Views/Background/FillColour.cs" id="1_wbcuy"]
+[ext_resource type="Script" uid="uid://i0ffl6he2lwv" path="res://Entities/Background/FillColour.cs" id="1_wbcuy"]
 
 [node name="Background" type="Control" unique_id=567353751]
 layout_mode = 3

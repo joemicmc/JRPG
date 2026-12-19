@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cl7ll2fixbkik"]
+
+[ext_resource type="Script" uid="uid://byiy0gamb8h6h" path="res://Screens/Field.cs" id="1_flqoq"]
+[ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Entities/Background/Background.tscn" id="2_0t74r"]
+[ext_resource type="PackedScene" uid="uid://da3wjg6i5ifth" path="res://Entities/World/World.tscn" id="3_ruc76"]
+[ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Entities/Background/FillColour.tscn" id="3_s2ljr"]
+[ext_resource type="PackedScene" uid="uid://bl5s628trxqi6" path="res://Entities/UI/UI.tscn" id="4_s2ljr"]
+[ext_resource type="PackedScene" uid="uid://b2i38gkxnrbc5" path="res://Entities/Transition/Transition.tscn" id="5_1nc2m"]
+
+[node name="Field" type="Node" unique_id=1920016366]
+script = ExtResource("1_flqoq")
+
+[node name="Background" parent="." unique_id=1587873072 instance=ExtResource("2_0t74r")]
+
+[node name="Background" parent="Background" unique_id=567353751 instance=ExtResource("3_s2ljr")]
+
+[node name="World" parent="." unique_id=1161894288 instance=ExtResource("3_ruc76")]
+
+[node name="UI" parent="." unique_id=183635799 instance=ExtResource("4_s2ljr")]
+
+[node name="Transition" parent="." unique_id=484687871 instance=ExtResource("5_1nc2m")]

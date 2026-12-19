@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://w0bmmoek0be3"]
 
 [ext_resource type="Script" uid="uid://drrdark8cqhb2" path="res://Screens/Intro.cs" id="1_rau28"]
-[ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Views/Background/Background.tscn" id="2_8ytrl"]
-[ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Views/Background/FillColour.tscn" id="3_3n0s5"]
-[ext_resource type="PackedScene" uid="uid://s333xkrxdrx4" path="res://Views/UI/Sprite.tscn" id="3_omrn2"]
-[ext_resource type="PackedScene" uid="uid://fd7yut3mxy52" path="res://Views/World/Text.tscn" id="3_uma4e"]
-[ext_resource type="PackedScene" uid="uid://da3wjg6i5ifth" path="res://Views/World/World.tscn" id="4_3n0s5"]
-[ext_resource type="PackedScene" uid="uid://bl5s628trxqi6" path="res://Views/UI/UI.tscn" id="6_1qmnd"]
+[ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Entities/Background/Background.tscn" id="2_8ytrl"]
+[ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Entities/Background/FillColour.tscn" id="3_3n0s5"]
+[ext_resource type="PackedScene" uid="uid://s333xkrxdrx4" path="res://Entities/UI/Sprite.tscn" id="3_omrn2"]
+[ext_resource type="PackedScene" uid="uid://fd7yut3mxy52" path="res://Entities/World/Text.tscn" id="3_uma4e"]
+[ext_resource type="PackedScene" uid="uid://da3wjg6i5ifth" path="res://Entities/World/World.tscn" id="4_3n0s5"]
+[ext_resource type="PackedScene" uid="uid://bl5s628trxqi6" path="res://Entities/UI/UI.tscn" id="6_1qmnd"]
 
 [node name="Intro" type="Node" unique_id=126771351]
 script = ExtResource("1_rau28")

@@ -1,7 +1,7 @@
 using Godot;
 using JRPG.Game.Data;
 
-namespace JRPG.Game.Views.Transition;
+namespace JRPG.Game.Entities.Transition;
 
 [Icon("res://Content/Icons/Transition.svg")]
 public partial class Transition : CanvasLayer

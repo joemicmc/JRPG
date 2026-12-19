@@ -1,8 +1,8 @@
 using Godot;
+using JRPG.Game.Entities.UI;
+using JRPG.Game.Entities.World;
 using JRPG.Game.Extensions;
 using JRPG.Game.Messages;
-using JRPG.Game.Views.UI;
-using JRPG.Game.Views.World;
 
 namespace JRPG.Game.Screens;
 

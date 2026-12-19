@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://s333xkrxdrx4"]
 
-[ext_resource type="Script" uid="uid://bewxc7ykqxjyi" path="res://Views/UI/Sprite.cs" id="1_uph1y"]
+[ext_resource type="Script" uid="uid://bewxc7ykqxjyi" path="res://Entities/UI/Sprite.cs" id="1_uph1y"]
 [ext_resource type="Texture2D" uid="uid://chry00ixvq45p" path="res://Content/Textures/Splash.png" id="2_nnop2"]
 
 [node name="Image" type="Control" unique_id=866411677]

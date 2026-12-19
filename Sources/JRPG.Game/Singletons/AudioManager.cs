@@ -2,7 +2,7 @@ using Godot;
 using JRPG.Game.Extensions;
 using JRPG.Game.Messages;
 
-namespace JRPG.Game;
+namespace JRPG.Game.Singletons;
 
 public partial class AudioManager : Node
 {

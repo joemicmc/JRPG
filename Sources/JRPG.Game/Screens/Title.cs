@@ -1,7 +1,8 @@
 using Godot;
+using JRPG.Game.Entities.Transition;
+using JRPG.Game.Entities.UI;
 using JRPG.Game.Extensions;
-using JRPG.Game.Views.Transition;
-using JRPG.Game.Views.UI;
+using JRPG.Game.Messages;
 
 namespace JRPG.Game.Screens;
 
@@ -18,8 +19,8 @@ public partial class Title : Node
 
 		await _transition.FadeToColoursAsync(1.0);
 
-		await this.WaitAsync(1.0);
-
 		_pressSomething.Flash(1.0);
+
+		this.Subscribe<ActionJustPressed>(() => this.Publish(new ChangeScreen { Name = "Field" }));
 	}
 }

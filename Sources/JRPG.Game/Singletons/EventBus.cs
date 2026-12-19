@@ -1,6 +1,7 @@
 using Godot;
+using JRPG.Game.Messages;
 
-namespace JRPG.Game;
+namespace JRPG.Game.Singletons;
 
 public partial class EventBus : Node
 {
@@ -15,16 +16,12 @@ public partial class EventBus : Node
 
 	public void Subscribe<T>(Node owner, Action<T> handler)
 	{
-		if (!_handlers.TryGetValue(typeof(T), out var list))
-		{
-			list = [];
-			_handlers[typeof(T)] = list;
-		}
+		AddSubscription<T>(owner, handler);
+	}
 
-		if (!list.Exists(subscription => subscription.Owner == owner && subscription.Handler.Equals(handler)))
-		{
-			list.Add(new Subscription { Owner = owner, Handler = handler });
-		}
+	public void Subscribe<T>(Node owner, Action handler)
+	{
+		AddSubscription<T>(owner, handler);
 	}
 
 	public void Unsubscribe<T>(Action<T> handler)
@@ -47,9 +44,18 @@ public partial class EventBus : Node
 		// Copy so handlers may subscribe or unsubscribe while being invoked.
 		foreach (var subscription in list.ToArray())
 		{
-			if (!IsDisposed(subscription))
+			if (IsDisposed(subscription))
 			{
-				((Action<T>)subscription.Handler)(message);
+				continue;
+			}
+
+			if (subscription.Handler is Action<T> handler)
+			{
+				handler(message);
+			}
+			else
+			{
+				((Action)subscription.Handler)();
 			}
 		}
 	}
@@ -57,5 +63,16 @@ public partial class EventBus : Node
 	private static bool IsDisposed(Subscription subscription)
 	{
 		return !GodotObject.IsInstanceValid(subscription.Owner) || subscription.Owner.IsQueuedForDeletion();
+	}
+
+	private void AddSubscription<T>(Node owner, Delegate handler)
+	{
+		if (!_handlers.TryGetValue(typeof(T), out var list))
+		{
+			list = [];
+			_handlers[typeof(T)] = list;
+		}
+
+		list.Add(new Subscription { Owner = owner, Handler = handler });
 	}
 }

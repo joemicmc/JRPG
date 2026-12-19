@@ -19,10 +19,11 @@ config/icon="res://Content/Icon.svg"
 
 [autoload]
 
-TraceInitializer="*res://TraceInitializer.cs"
-EventBus="*res://EventBus.cs"
-AudioManager="*res://AudioManager.cs"
-ScreenManager="*res://ScreenManager.cs"
+TraceInitializer="*res://Singletons/TraceInitializer.cs"
+EventBus="*res://Singletons/EventBus.cs"
+AudioManager="*res://Singletons/AudioManager.cs"
+ScreenManager="*res://Singletons/ScreenManager.cs"
+InputManager="*res://Singletons/InputManager.cs"
 
 [display]
 

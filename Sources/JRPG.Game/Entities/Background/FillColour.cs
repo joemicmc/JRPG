@@ -1,7 +1,7 @@
 using Godot;
 using JRPG.Game.Data;
 
-namespace JRPG.Game.Views.Background;
+namespace JRPG.Game.Entities.Background;
 
 [Tool]
 [Icon("res://Content/Icons/FillColour.svg")]

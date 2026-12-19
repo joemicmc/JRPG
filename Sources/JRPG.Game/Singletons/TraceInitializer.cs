@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using Godot;
 
-namespace JRPG.Game;
+namespace JRPG.Game.Singletons;
 
 public partial class TraceInitializer : Node
 {
