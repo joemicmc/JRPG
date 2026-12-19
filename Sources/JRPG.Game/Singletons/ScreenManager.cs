@@ -1,6 +1,7 @@
 using Godot;
 using JRPG.Game.Extensions;
 using JRPG.Game.Messages;
+using JRPG.Game.Screens;
 
 namespace JRPG.Game.Singletons;
 
@@ -17,7 +18,7 @@ public partial class ScreenManager : Node
 			.CallDeferred();
 	}
 
-	private void SwitchScreen(string screenName)
+	private async void SwitchScreen(string screenName)
 	{
 		var path = $"res://Screens/{screenName}.tscn";
 		var scene = GD.Load<PackedScene>(path);
@@ -32,9 +33,17 @@ public partial class ScreenManager : Node
 		var tree = GetTree();
 		var previousScreen = tree.CurrentScene;
 
+		if (previousScreen != null)
+		{
+			if (previousScreen is Screen screen)
+			{
+				await screen.ExitAsync();
+			}
+
+			previousScreen.QueueFree();
+		}
+
 		tree.Root.AddChild(nextScreen);
 		tree.CurrentScene = nextScreen;
-
-		previousScreen?.QueueFree();
 	}
 }

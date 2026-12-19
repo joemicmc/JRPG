@@ -1,4 +1,3 @@
-using Godot;
 using JRPG.Game.Entities.Transition;
 using JRPG.Game.Entities.UI;
 using JRPG.Game.Extensions;
@@ -6,7 +5,7 @@ using JRPG.Game.Messages;
 
 namespace JRPG.Game.Screens;
 
-public partial class Title : Node
+public partial class Title : Screen
 {
 	private Transition _transition;
 
@@ -17,10 +16,15 @@ public partial class Title : Node
 		_transition = GetNode<Transition>("%Transition");
 		_pressSomething = GetNode<Sprite>("%PressSomething");
 
-		await _transition.FadeToColoursAsync(1.0);
+		await _transition.FadeFromBlackAsync(1.0);
 
 		_pressSomething.Flash(1.0);
 
 		this.Subscribe<ActionJustPressed>(() => this.Publish(new ChangeScreen { Name = "Field" }));
+	}
+
+	public override async Task ExitAsync()
+	{
+		await _transition.FadeToBlackAsync(1.0);
 	}
 }

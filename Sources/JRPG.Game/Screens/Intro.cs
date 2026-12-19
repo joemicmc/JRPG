@@ -1,4 +1,3 @@
-using Godot;
 using JRPG.Game.Entities.UI;
 using JRPG.Game.Entities.World;
 using JRPG.Game.Extensions;
@@ -6,7 +5,7 @@ using JRPG.Game.Messages;
 
 namespace JRPG.Game.Screens;
 
-public partial class Intro : Node
+public partial class Intro : Screen
 {
 	private Sprite _splash;
 

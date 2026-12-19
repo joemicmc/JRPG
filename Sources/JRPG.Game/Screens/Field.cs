@@ -1,5 +1,5 @@
 namespace JRPG.Game.Screens;
 
-internal class Field
+public partial class Field : Screen
 {
 }

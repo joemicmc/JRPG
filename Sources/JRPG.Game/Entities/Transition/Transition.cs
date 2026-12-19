@@ -6,6 +6,8 @@ namespace JRPG.Game.Entities.Transition;
 [Icon("res://Content/Icons/Transition.svg")]
 public partial class Transition : CanvasLayer
 {
+	private static readonly Color[] Colours = [Colour.Black, Colour.Blue, Colour.Magenta, Colour.Peach, Colour.White];
+
 	private ColorRect _colorRect;
 
 	public override void _Ready()
@@ -13,9 +15,18 @@ public partial class Transition : CanvasLayer
 		_colorRect = GetNode<ColorRect>("%ColorRect");
 	}
 
-	public async Task FadeToColoursAsync(double duration)
+	public Task FadeFromBlackAsync(double duration)
 	{
-		var colours = new[] { Colour.Black, Colour.Blue, Colour.Magenta, Colour.Peach, Colour.White };
+		return FadeAsync(duration, Colours);
+	}
+
+	public Task FadeToBlackAsync(double duration)
+	{
+		return FadeAsync(duration, [.. Colours.Reverse()]);
+	}
+
+	private async Task FadeAsync(double duration, Color[] colours)
+	{
 		_colorRect.Modulate = colours[0];
 		var tween = _colorRect.CreateTween();
 		var interval = duration / ((colours.Length - 1) * 2);
