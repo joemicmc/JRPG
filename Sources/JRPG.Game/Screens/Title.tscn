@@ -7,10 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://chagc3qmwj77k" path="res://Views/World/Scroll.tscn" id="4_vtb1w"]
 [ext_resource type="Texture2D" uid="uid://cha6qlfsddbbs" path="res://Content/Textures/BackgroundClouds.png" id="5_htj5u"]
 [ext_resource type="Texture2D" uid="uid://dnspu0nawg6ne" path="res://Content/Textures/ForegroundClouds.png" id="6_k5kd1"]
-[ext_resource type="Texture2D" uid="uid://dt8idr2ov36lg" path="res://Content/Textures/PressStart.png" id="7_r2aqb"]
 [ext_resource type="PackedScene" uid="uid://b2i38gkxnrbc5" path="res://Views/Transition/Transition.tscn" id="9_knyja"]
 [ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Views/Background/Background.tscn" id="10_bgview"]
 [ext_resource type="PackedScene" uid="uid://da3wjg6i5ifth" path="res://Views/World/World.tscn" id="11_worldv"]
+[ext_resource type="Texture2D" uid="uid://dcm7roudlj13w" path="res://Content/Textures/PressSomething.png" id="11_y23k8"]
 [ext_resource type="PackedScene" uid="uid://bl5s628trxqi6" path="res://Views/UI/UI.tscn" id="12_uiview"]
 
 [node name="Title" type="Node" unique_id=2115248377]
@@ -50,7 +50,7 @@ offset_top = -24.0
 offset_bottom = -24.0
 Texture = ExtResource("3_m4q55")
 
-[node name="PressStart" parent="UI" unique_id=1550242365 instance=ExtResource("2_wjof2")]
+[node name="PressSomething" parent="UI" unique_id=1550242365 instance=ExtResource("2_wjof2")]
 unique_name_in_owner = true
 visible = false
 anchors_preset = 8
@@ -60,7 +60,7 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 offset_top = 68.0
 offset_bottom = 68.0
-Texture = ExtResource("7_r2aqb")
+Texture = ExtResource("11_y23k8")
 
 [node name="Transition" parent="." unique_id=484687871 instance=ExtResource("9_knyja")]
 unique_name_in_owner = true

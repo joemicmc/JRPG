@@ -9,17 +9,17 @@ public partial class Title : Node
 {
 	private Transition _transition;
 
-	private Sprite _pressStart;
+	private Sprite _pressSomething;
 
 	public override async void _Ready()
 	{
 		_transition = GetNode<Transition>("%Transition");
-		_pressStart = GetNode<Sprite>("%PressStart");
+		_pressSomething = GetNode<Sprite>("%PressSomething");
 
 		await _transition.FadeToColoursAsync(1.0);
 
 		await this.WaitAsync(1.0);
 
-		_pressStart.Flash(1.0);
+		_pressSomething.Flash(1.0);
 	}
 }
