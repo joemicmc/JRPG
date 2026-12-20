@@ -31,6 +31,7 @@
 
 	<ItemGroup>
 		<None Include=".editorconfig" />
+		<None Include="Addons\TilesetPlugin\plugin.cfg" />
 		<None Include="Content\Icons\Scroll.svg" />
 		<None Include="Directory.Build.targets" />
 		<None Include="export_presets.cfg" />

@@ -39,6 +39,10 @@ window/stretch/scale_mode="integer"
 project/assembly_name="JRPG.Game"
 project/solution_directory=".."
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://Addons/TilesetPlugin/plugin.cfg")
+
 [gui]
 
 theme/custom_font="uid://bdwikhfnw3ow8"
@@ -61,4 +65,4 @@ font_data_dynamic={
 
 textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
-environment/defaults/default_clear_color=Color(0.7764706, 0, 0.7764706, 1)
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)

@@ -1,3 +1,4 @@
+using Godot;
 using JRPG.Game.Entities.Transition;
 using JRPG.Game.Entities.UI;
 using JRPG.Game.Extensions;
@@ -11,6 +12,8 @@ public partial class Title : Screen
 
 	private Sprite _pressSomething;
 
+	private Tween _pressSomethingFlash;
+
 	public override async void _Ready()
 	{
 		_transition = GetNode<Transition>("%Transition");
@@ -18,13 +21,17 @@ public partial class Title : Screen
 
 		await _transition.FadeFromBlackAsync(1.0);
 
-		_pressSomething.Flash(1.0);
+		_pressSomething.Show();
+		_pressSomethingFlash = _pressSomething.Flash(1.0);
 
 		this.Subscribe<ActionJustPressed>(() => this.Publish(new ChangeScreen { Name = "Field" }));
 	}
 
 	public override async Task ExitAsync()
 	{
+		_pressSomethingFlash.Stop();
+		_pressSomething.Hide();
+
 		await _transition.FadeToBlackAsync(1.0);
 	}
 }

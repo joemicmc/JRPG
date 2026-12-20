@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cl7ll2fixbkik"]
+[gd_scene format=4 uid="uid://cl7ll2fixbkik"]
 
 [ext_resource type="Script" uid="uid://byiy0gamb8h6h" path="res://Screens/Field.cs" id="1_flqoq"]
 [ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Entities/Background/Background.tscn" id="2_0t74r"]
@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cvv80xlgblg2a" path="res://Entities/Background/FillColour.tscn" id="3_s2ljr"]
 [ext_resource type="PackedScene" uid="uid://bl5s628trxqi6" path="res://Entities/UI/UI.tscn" id="4_s2ljr"]
 [ext_resource type="PackedScene" uid="uid://b2i38gkxnrbc5" path="res://Entities/Transition/Transition.tscn" id="5_1nc2m"]
+[ext_resource type="TileSet" uid="uid://3cfxsiyf8vd2" path="res://Content/Tilesets/Tileset.tres" id="6_k3m2p"]
 
 [node name="Field" type="Node" unique_id=1920016366]
 script = ExtResource("1_flqoq")
@@ -15,6 +16,10 @@ script = ExtResource("1_flqoq")
 [node name="Background" parent="Background" unique_id=567353751 instance=ExtResource("3_s2ljr")]
 
 [node name="World" parent="." unique_id=1161894288 instance=ExtResource("3_ruc76")]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="World" unique_id=1881154682]
+tile_map_data = PackedByteArray("AAABAAQAAAAEAAIAAAABAAMAAAAIAAAAAAABAAUAAAAAAAEAAAABAAYAAAAAAAEAAAABAAcAAAAAAAEAAAABAAgAAAAAAAEAAAABAAkAAAABAAIAAAACAAkAAAACAAMAAAADAAkAAAACAAMAAAAEAAkAAAAFAAMAAAAFAAkAAAALAAMAAAALAAQAAAALAAMAAAALAAMAAAALAAAAAAAKAAMAAAAKAAAAAAAEAAMAAAALAAAAAAAKAAQAAAAJAAMAAAAJAAQAAAAJAAMAAAAIAAQAAAAJAAEAAAAHAAQAAAAKAAAAAAAGAAQAAAAKAAAAAAAFAAQAAAAKAAAAAAAEAAQAAAAKAAIAAAADAAQAAAAJAAMAAAACAAQAAAAJAAMAAAAEAAYAAAAIAAEAAAAFAAYAAAAJAAIAAAAGAAYAAAAJAAIAAAAHAAYAAAAJAAIAAAAHAAUAAAAJAAIAAAAGAAUAAAAJAAIAAAAFAAUAAAAJAAIAAAAEAAUAAAAIAAEAAAAEAAcAAAAIAAEAAAAFAAcAAAAGAAIAAAAHAAcAAAAFAAIAAAAGAAcAAAAJAAMAAAAIAAcAAAALAAIAAAAIAAUAAAALAAIAAAAFAAgAAAALAAIAAAAEAAgAAAAIAAEAAAAIAAgAAAAGAAEAAAAIAAYAAAALAAIAAAALAAgAAAALAAAAAAAKAAgAAAAKAAAAAAAJAAgAAAAKAAAAAAAHAAgAAAAIAAEAAAAHAAkAAAAIAAMAAAAIAAkAAAAJAAMAAAAJAAkAAAAJAAMAAAAKAAkAAAAJAAMAAAALAAkAAAALAAMAAAADAAMAAAAKAAAAAAACAAMAAAAKAAAAAAAIAAMAAAAIAAAAAAAJAAMAAAAKAAAAAAA=")
+tile_set = ExtResource("6_k3m2p")
 
 [node name="UI" parent="." unique_id=183635799 instance=ExtResource("4_s2ljr")]
 
