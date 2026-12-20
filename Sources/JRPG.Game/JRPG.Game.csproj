@@ -34,6 +34,7 @@
 		<None Include="Addons\TilesetPlugin\plugin.cfg" />
 		<None Include="Content\Icons\Scroll.svg" />
 		<None Include="Directory.Build.targets" />
+		<None Include="Entities\World\Actor.tscn" />
 		<None Include="export_presets.cfg" />
 		<None Include="project.godot" />
 	</ItemGroup>
