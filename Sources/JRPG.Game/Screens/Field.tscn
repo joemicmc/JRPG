@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cl7ll2fixbkik"]
+[gd_scene format=4 uid="uid://cl7ll2fixbkik"]
 
 [ext_resource type="Script" uid="uid://byiy0gamb8h6h" path="res://Screens/Field.cs" id="1_flqoq"]
 [ext_resource type="PackedScene" uid="uid://dnb3w0106qwi7" path="res://Entities/Background/Background.tscn" id="2_0t74r"]
@@ -19,7 +19,7 @@ script = ExtResource("1_flqoq")
 [node name="World" parent="." unique_id=1161894288 instance=ExtResource("3_ruc76")]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="World" unique_id=1881154682]
-tile_map_data = PackedByteArray(0, 0, 3, 0, 2, 0, 0, 0, 0, 0, 3, 0, 0, 0)
+tile_map_data = PackedByteArray("AAADAAIAAAAKAAAAAAAFAAIAAAALAAAAAAAEAAIAAAAKAAAAAAABAAIAAAAKAAAAAAABAAMAAAAJAAIAAAACAAMAAAAJAAIAAAADAAMAAAAJAAIAAAAEAAMAAAAJAAIAAAAFAAMAAAALAAIAAAAFAAQAAAALAAMAAAAEAAQAAAAJAAMAAAADAAQAAAAJAAMAAAACAAQAAAAJAAMAAAABAAQAAAAJAAMAAAAAAAQAAAAIAAMAAAAAAAMAAAAIAAEAAAAAAAIAAAAIAAAAAAACAAIAAAAKAAAAAAA=")
 tile_set = ExtResource("6_k3m2p")
 
 [node name="Actor" parent="World" unique_id=52898419 instance=ExtResource("7_actor")]

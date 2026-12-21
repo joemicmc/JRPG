@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://daswr41r8n0r6"
-path="res://.godot/imported/TilesetRoom.png-04ff514145e5573c7627aa6b17d12ea1.ctex"
+uid="uid://b2b6dmh8gt2t8"
+path="res://.godot/imported/Dungeon_Tileset_RoomAtlas.png-afcea9b6ea9b1ae7aa13c3f79b58c6cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Content/Tilesets/TilesetRoom.png"
-dest_files=["res://.godot/imported/TilesetRoom.png-04ff514145e5573c7627aa6b17d12ea1.ctex"]
+source_file="res://Content/Tilesets/Dungeon/Dungeon_Tileset_RoomAtlas.png"
+dest_files=["res://.godot/imported/Dungeon_Tileset_RoomAtlas.png-afcea9b6ea9b1ae7aa13c3f79b58c6cc.ctex"]
 
 [params]
 
