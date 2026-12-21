@@ -14,7 +14,7 @@ public partial class TilesetPlugin : EditorPlugin
 
 	private const double CheckIntervalSeconds = 1.0;
 
-	private const int TileSize = 16;
+	private const int TileSize = 32;
 
 	private const int SourceColumns = 8;
 
@@ -22,17 +22,13 @@ public partial class TilesetPlugin : EditorPlugin
 	private static readonly int[,] RoomLayout =
 	{
 		{ 1, 2, 3, 4, 5, 3, 3, 7, 2, 6, 3, 4 },
-		{ 9, 10, 11, 12, 13, 11, 11, 15, 10, 14, 11, 12 },
-		{ 17, 21, 22, 23, 22, 29, 30, 22, 18, 19, 19, 20 },
+		{ 9, 10, 11, 12, 14, 21, 22, 14, 10, 11, 11, 12 },
 		{ 0, 5, 6, 7, 5, 7, 5, 7, 0, 7, 0, 5 },
-		{ 0, 13, 14, 15, 13, 15, 13, 15, 0, 15, 0, 13 },
-		{ 17, 21, 22, 23, 18, 19, 19, 20, 18, 30, 0, 30 },
+		{ 9, 13, 14, 15, 10, 11, 11, 12, 10, 22, 0, 22 },
 		{ 0, 5, 6, 7, 0, 0, 0, 0, 7, 0, 5, 0 },
-		{ 0, 13, 14, 15, 0, 0, 0, 0, 15, 0, 13, 0 },
-		{ 25, 26, 27, 28, 21, 29, 30, 23, 29, 19, 29, 20 },
+		{ 17, 18, 19, 20, 13, 21, 22, 15, 21, 11, 21, 12 },
 		{ 1, 2, 3, 4, 6, 7, 5, 6, 0, 0, 0, 0 },
-		{ 9, 10, 11, 12, 14, 15, 13, 14, 0, 0, 0, 0 },
-		{ 25, 26, 27, 28, 30, 27, 27, 29, 26, 27, 22, 28 },
+		{ 17, 18, 19, 20, 22, 19, 19, 21, 18, 19, 14, 20 },
 	};
 
 	private double elapsedSeconds;
@@ -106,7 +102,7 @@ public partial class TilesetPlugin : EditorPlugin
 		var source = Image.LoadFromFile(ProjectSettings.GlobalizePath(sourcePath));
 		if (source == null)
 		{
-			return Array.Empty<byte>();
+			return [];
 		}
 
 		source.Convert(Image.Format.Rgba8);
