@@ -42,6 +42,7 @@
 		<None Include="Directory.Build.targets" />
 		<None Include="export_presets.cfg" />
 		<None Include="project.godot" />
+		<None Include="Shaders\Iris.gdshader" />
 	</ItemGroup>
 
 	<!-- added by the 2dog tool: properties 2dog hosts need that were not already set -->

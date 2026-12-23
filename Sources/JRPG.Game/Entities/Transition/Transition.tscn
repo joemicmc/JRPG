@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://b2i38gkxnrbc5"]
 
 [ext_resource type="Script" uid="uid://cvlejj6k8gsxs" path="res://Entities/Transition/Transition.cs" id="1_eoyu3"]
+[ext_resource type="Shader" path="res://Shaders/Iris.gdshader" id="2_iris"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_y7bpm"]
 blend_mode = 3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iris"]
+shader = ExtResource("2_iris")
 
 [node name="Transition" type="CanvasLayer" unique_id=484687871]
 script = ExtResource("1_eoyu3")
@@ -11,6 +15,16 @@ script = ExtResource("1_eoyu3")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1823350552]
 unique_name_in_owner = true
 material = SubResource("CanvasItemMaterial_y7bpm")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CircleRect" type="ColorRect" parent="." unique_id=2068432117]
+unique_name_in_owner = true
+visible = false
+material = SubResource("ShaderMaterial_iris")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
