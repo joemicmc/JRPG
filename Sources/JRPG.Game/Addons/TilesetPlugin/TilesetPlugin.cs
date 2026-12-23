@@ -24,11 +24,10 @@ public partial class TilesetPlugin : EditorPlugin
 
 	private const double CheckIntervalSeconds = 1.0;
 
-	// Source tile reference numbers. Zero is transparent.
 	private static readonly int[,] RoomAtlasLayout =
 	{
 		{ 1, 2, 3, 4, 5, 3, 3, 7, 2, 6, 3, 4 },
-		{ 9, 10, 11, 12, 14, 21, 22, 14, 10, 11, 11, 12 },
+		{ 9, 13, 14, 15, 14, 21, 22, 14, 10, 11, 11, 12 },
 		{ 0, 5, 6, 7, 5, 7, 5, 7, 0, 7, 0, 5 },
 		{ 9, 13, 14, 15, 10, 11, 11, 12, 10, 22, 0, 22 },
 		{ 0, 5, 6, 7, 0, 0, 0, 0, 7, 0, 5, 0 },
@@ -51,6 +50,7 @@ public partial class TilesetPlugin : EditorPlugin
 	public override void _Process(double delta)
 	{
 		elapsedSeconds += delta;
+
 		if (elapsedSeconds < CheckIntervalSeconds)
 		{
 			return;
@@ -63,6 +63,7 @@ public partial class TilesetPlugin : EditorPlugin
 	private static void RegisterAsepriteSetting()
 	{
 		var editorSettings = EditorInterface.Singleton.GetEditorSettings();
+
 		if (editorSettings.HasSetting(AsepriteSettingPath))
 		{
 			return;
@@ -75,6 +76,7 @@ public partial class TilesetPlugin : EditorPlugin
 	{
 		var filePaths = new List<string>();
 		using var folder = DirAccess.Open(folderPath);
+
 		if (folder == null)
 		{
 			return filePaths;
@@ -123,30 +125,26 @@ public partial class TilesetPlugin : EditorPlugin
 		}
 	}
 
-	private static bool CreateMissingAtlases(List<string> filePaths)
+	private static bool SyncAtlases(List<string> filePaths)
 	{
 		var asepritePrefixes = filePaths
 			.Where(IsAsepriteFile)
 			.Select(filePath => filePath[..^AsepriteExtension.Length] + "_")
 			.ToList();
 
-		var atlasesCreated = false;
-		foreach (var texturePath in filePaths)
+		var atlasesChanged = false;
+
+		foreach (var texturePath in filePaths.Where(filePath => IsLayerExport(filePath, asepritePrefixes)))
 		{
-			if (!IsLayerExport(texturePath, asepritePrefixes))
-			{
-				continue;
-			}
+			var atlasPath = $"{texturePath[..^TextureExtension.Length]}{RoomAtlasSuffix}{TextureExtension}";
 
-			if (!SyncAtlas(texturePath, GetAtlasPath(texturePath)))
+			if (SyncAtlas(texturePath, atlasPath))
 			{
-				continue;
+				atlasesChanged = true;
 			}
-
-			atlasesCreated = true;
 		}
 
-		return atlasesCreated;
+		return atlasesChanged;
 	}
 
 	private static bool IsLayerExport(string filePath, List<string> asepritePrefixes)
@@ -156,14 +154,10 @@ public partial class TilesetPlugin : EditorPlugin
 			&& asepritePrefixes.Any(prefix => filePath.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
 	}
 
-	private static string GetAtlasPath(string texturePath)
-	{
-		return $"{texturePath[..^TextureExtension.Length]}{RoomAtlasSuffix}{TextureExtension}";
-	}
-
 	private static byte[] BuildAtlasBytes(string sourcePath)
 	{
 		var source = Image.LoadFromFile(ProjectSettings.GlobalizePath(sourcePath));
+
 		if (source == null)
 		{
 			return [];
@@ -171,11 +165,13 @@ public partial class TilesetPlugin : EditorPlugin
 
 		source.Convert(Image.Format.Rgba8);
 		var atlas = Image.CreateEmpty(RoomAtlasLayout.GetLength(1) * TileSize, RoomAtlasLayout.GetLength(0) * TileSize, false, Image.Format.Rgba8);
+
 		for (var row = 0; row < RoomAtlasLayout.GetLength(0); row++)
 		{
 			for (var column = 0; column < RoomAtlasLayout.GetLength(1); column++)
 			{
 				var reference = RoomAtlasLayout[row, column];
+
 				if (reference == 0)
 				{
 					continue;
@@ -193,6 +189,7 @@ public partial class TilesetPlugin : EditorPlugin
 	private static bool SyncAtlas(string sourcePath, string atlasPath)
 	{
 		var atlasBytes = BuildAtlasBytes(sourcePath);
+
 		if (atlasBytes.Length == 0)
 		{
 			return false;
@@ -204,6 +201,7 @@ public partial class TilesetPlugin : EditorPlugin
 		}
 
 		using var file = FileAccess.Open(atlasPath, FileAccess.ModeFlags.Write);
+
 		if (file == null)
 		{
 			GD.PushError($"TilesetPlugin: could not write {atlasPath}.");
@@ -217,8 +215,10 @@ public partial class TilesetPlugin : EditorPlugin
 	private void SyncTilesets()
 	{
 		var exported = ExportChangedAsepriteFiles(GetFilePaths(TilesetsFolder));
-		var atlasesCreated = CreateMissingAtlases(GetFilePaths(TilesetsFolder));
-		if (!exported && !atlasesCreated)
+
+		var atlasesChanged = SyncAtlases(GetFilePaths(TilesetsFolder));
+
+		if (!exported && !atlasesChanged)
 		{
 			return;
 		}
@@ -230,6 +230,7 @@ public partial class TilesetPlugin : EditorPlugin
 	private bool ExportChangedAsepriteFiles(List<string> filePaths)
 	{
 		var exported = false;
+
 		foreach (var filePath in filePaths)
 		{
 			if (!IsAsepriteFile(filePath))
@@ -238,6 +239,7 @@ public partial class TilesetPlugin : EditorPlugin
 			}
 
 			var modifiedTime = FileAccess.GetModifiedTime(filePath);
+
 			if (asepriteModifiedTimes.TryGetValue(filePath, out var knownTime) && knownTime == modifiedTime)
 			{
 				continue;

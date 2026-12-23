@@ -6,14 +6,23 @@ namespace JRPG.Game.Singletons;
 
 public partial class InputManager : Node
 {
-	public override void _Process(double delta)
+	private ulong _lastPublishedFrame = ulong.MaxValue;
+
+	public override void _Input(InputEvent @event)
 	{
-		foreach (var action in InputMap.GetActions())
+		if (@event is not InputEventKey { Pressed: true, Echo: false })
 		{
-			if (Input.IsActionJustPressed(action))
-			{
-				this.Publish(new ActionJustPressed { Action = action });
-			}
+			return;
 		}
+
+		var frame = Engine.GetProcessFrames();
+
+		if (frame == _lastPublishedFrame)
+		{
+			return;
+		}
+
+		_lastPublishedFrame = frame;
+		this.Publish(new AnyActionJustPressed { });
 	}
 }

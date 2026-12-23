@@ -2,6 +2,288 @@
 
 [ext_resource type="Texture2D" uid="uid://b2b6dmh8gt2t8" path="res://Content/Tilesets/Dungeon/Dungeon_Tileset_RoomAtlas.png" id="1_hcwo1"]
 
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_ch5kp"]
+vertices = PackedVector2Array(5.3359375, 16, -5.3359375, 16, -5.3359375, -26.664063, 5.3359375, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -26.666668, 5.333334, -26.666668, 5.333334, 16, -5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_dct1m"]
+vertices = PackedVector2Array(5.3359375, 16, -5.3359375, 16, -5.3359375, -16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, 16, -5.333333, -16, 5.333334, -16, 5.333334, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_oyjrr"]
+vertices = PackedVector2Array(5.3359375, 5.3359375, -5.3359375, 5.3359375, -5.3359375, -16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -16, 5.333334, -16, 5.333334, 5.333334, -5.333333, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_0oh5g"]
+vertices = PackedVector2Array(5.3359375, 5.3359375, -5.3359375, 5.3359375, -5.3359375, -26.664063, 5.3359375, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -26.666668, 5.333334, -26.666668, 5.333334, 5.333334, -5.333333, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_5lfmx"]
+vertices = PackedVector2Array(16, 16, -16, 16, -16, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, 16, -26.666668, 16, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hcwo1"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 16, -5.3359375, 16, -16, 5.3359375, -16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5, 6)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333334, 16, -16, 5.333334, -16, -16, 5.333333, -16, 5.333333, -37.333336, 16, -26.666668, 16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_d0vaj"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -5.3359375, 16, -16, 5.3359375, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 16, -16, 16, 5.333334, 5.333334, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_yien6"]
+vertices = PackedVector2Array(5.3359375, 16, -16, 16, -16, -26.664063, 5.3359375, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, 5.333333, -26.666668, 5.333333, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_dg3ic"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, 5.3359375, 16, -16, 16, -16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 0, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 5.333333, -16, 5.333333, -37.333336, 16, -26.666668, 16, 5.333334, 5.333333, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_v3x0v"]
+vertices = PackedVector2Array(5.3359375, 16, -16, 16, -16, -16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 5.333334, -16, 5.333334, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_tb0bu"]
+vertices = PackedVector2Array(5.3359375, 5.3359375, -16, 5.3359375, -16, -16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, 5.333334, 5.333333, 5.333334, 5.333333, -16, -16, -16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_t1f0f"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -5.3359375, 16, -5.3359375, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -26.666668, 16, -26.666668, 16, 5.333334, 5.333334, 16, -5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_rt6u0"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, 5.3359375, 16, -5.3359375, 16, -5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(3, 4, 5, 6, 0)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, 5.333334, 5.333334, 16, -5.333333, 16, -5.333333, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_koxii"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, -5.3359375, 5.3359375, -5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668, 16, 5.333334, -5.333333, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_8qg00"]
+vertices = PackedVector2Array(16, 5.3359375, -5.3359375, 5.3359375, -5.3359375, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -26.666668, 16, -26.666668, 16, 16, 16, 5.333334, -5.333333, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_h1mva"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -5.3359375, 16, -16, 5.3359375, -16, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, 16, -26.666668, 16, 5.333334, 5.333334, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_p51pj"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, 5.3359375, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(4, 7, 8, 9, 3, 2)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, 5.333334, -5.333333, 16, 5.333334, 16, 16, 5.333334, 16, -26.666668, 5.333334, -37.333336, 5.333334, -16, -5.333333, -16, -5.333333, -37.333336, -16, -26.666668)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_uva2x"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(4, 7, 3, 2)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668, 16, 5.333334, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_5uaur"]
+vertices = PackedVector2Array(16, 5.3359375, -16, 5.3359375, -16, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, -16, -26.666668, -16, 16, -16, 5.333334, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_5mw3y"]
+vertices = PackedVector2Array(5.3359375, 16, -5.3359375, 16, -16, 5.3359375, -16, -26.664063, 5.3359375, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, 5.333334, -26.666668, 5.333334, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_t6vua"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 5.3359375, -16, 5.3359375, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(3, 2, 4, 5, 6)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 5.333334, -16, 5.333334, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_ntlru"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 5.3359375, 5.3359375, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 3, 2, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 5.333334, -16, 5.333334, 5.333334, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_6lppj"]
+vertices = PackedVector2Array(5.3359375, 5.3359375, -16, 5.3359375, -16, -26.664063, 5.3359375, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(5.333333, -26.666668, -16, -26.666668, -16, 16, -16, 5.333334, 5.333333, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_7plig"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, -16, 5.3359375, -16, -16, 5.3359375, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 0, 3, 6, 7)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668, 16, 5.333334, 5.333334, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hy2s7"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 16, -5.3359375, 16, -5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668, 16, 16, -5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_sgm8v"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -5.3359375, 16, -5.3359375, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -16, 16, -16, 16, 5.333334, 5.333334, 16, -5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_svyoi"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 16, 5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, 5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(7, 8, 3, 2, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, 5.333333, -37.333336, 5.333333, -16, -5.333334, -16, -5.333334, -37.333336, -16, -26.666668, -16, 16, 5.333333, 16, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_l40k2"]
+vertices = PackedVector2Array(16, 16, -5.3359375, 16, -16, 5.3359375, -16, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, 16, -26.666668, 16, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_p0ls1"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 16, 16, 16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 3, 2, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 16, -16, 16, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_1uvgt"]
+vertices = PackedVector2Array(16, 16, -5.3359375, 16, -16, 5.3359375, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 16, -16, 16, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_kkscc"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 16, 5.3359375, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 3, 2, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 16, -16, 16, 5.333334, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_vvfhc"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -16, 16, -16, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, -16, -26.666668, -16, 16, 5.333333, 16, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_0jc4f"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 16, -16, 16, -16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, 5.333333, -37.333336, 5.333333, -16, -16, -16, -16, 16, 16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_2nw60"]
+vertices = PackedVector2Array(16, 5.3359375, 5.3359375, 16, -16, 16, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -16, -16, -16, -16, 16, 5.333333, 16, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_w4p0o"]
+vertices = PackedVector2Array(5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 5.3359375, -16, 5.3359375, -16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(0, 3, 4, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, 5.333333, -37.333336, 5.333333, -16, -16, -16, -16, 5.333334, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_v27no"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 16, -16, 16, 5.3359375, 5.3359375, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(3, 2, 4, 5, 6, 7)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -16, -5.333334, -16, -5.333334, -37.333336, -16, -26.666668, -16, 5.333334, -5.333334, 16, 5.333333, 16, 16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_cw6xb"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 16, 5.3359375, 16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 3, 2, 5)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(5.333333, -16, -5.333334, -16, -5.333334, -37.333336, -16, -26.666668, -16, 16, 5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_7sajt"]
+vertices = PackedVector2Array(5.3359375, 16, -5.3359375, 16, -16, 5.3359375, -16, -16, 5.3359375, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(5.333333, -16, -16, -16, -16, 5.333334, -5.333334, 16, 5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_c60v4"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(4, 7, 8, 3, 2)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -26.666668, -5.333333, -37.333336, -5.333333, -16, 5.333334, -16, 5.333334, -37.333336, 16, -26.666668, 16, 16, -5.333333, 16, -16, 5.333334)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_68l6k"]
+vertices = PackedVector2Array(16, 16, -5.3359375, 16, -5.3359375, -26.664063, 16, -26.664063)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, -5.333333, -26.666668, -5.333333, 16, 16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_eud17"]
+vertices = PackedVector2Array(16, 16, -5.3359375, 16, -5.3359375, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-5.333333, -16, 16, -16, 16, 16, -5.333333, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_1v0ia"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 5.3359375, 16, -16, 16, 16, -5.3359375, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(2, 4, 5, 6, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -16, -5.333333, -16, -5.333333, -37.333336, -16, -26.666668, -16, 5.333334, -5.333333, 16, 16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_px8tk"]
+vertices = PackedVector2Array(16, 5.3359375, -5.3359375, 5.3359375, -5.3359375, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, 5.333334, -5.333333, 5.333334, -5.333333, -16, 16, -16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_iiu0q"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 16, 5.3359375, -16, 5.3359375, -37.335938, 16, -26.664063, 16, 16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7), PackedInt32Array(4, 7, 3, 2)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(16, -26.666668, 5.333334, -37.333336, 5.333334, -16, -5.333333, -16, -5.333333, -37.333336, -16, -26.666668, -16, 16, 16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_qpgiu"]
+vertices = PackedVector2Array(-16, -26.664063, -5.3359375, -37.335938, -5.3359375, -16, -16, 16, 16, 5.3359375, 5.3359375, 16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 3, 2, 6)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(5.333334, 16, 16, 5.333334, 16, -16, -5.333333, -16, -5.333333, -37.333336, -16, -26.666668, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_er8qo"]
+vertices = PackedVector2Array(16, 16, -16, 16, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_litcx"]
+vertices = PackedVector2Array(16, 5.3359375, -16, 5.3359375, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 16, -16, 16, 5.333334, -16, 5.333334)])
+agent_radius = 0.0
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wl2ns"]
 texture = ExtResource("1_hcwo1")
 texture_region_size = Vector2i(32, 64)
@@ -10,12 +292,14 @@ texture_region_size = Vector2i(32, 64)
 0:0/0/terrain_set = 0
 0:0/0/terrain = 0
 0:0/0/terrains_peering_bit/bottom_side = 0
+0:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_ch5kp")
 1:0/0 = 0
 1:0/0/texture_origin = Vector2i(0, 16)
 1:0/0/terrain_set = 0
 1:0/0/terrain = 0
 1:0/0/terrains_peering_bit/right_side = 0
 1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_t1f0f")
 2:0/0 = 0
 2:0/0/texture_origin = Vector2i(0, 16)
 2:0/0/terrain_set = 0
@@ -23,12 +307,14 @@ texture_region_size = Vector2i(32, 64)
 2:0/0/terrains_peering_bit/right_side = 0
 2:0/0/terrains_peering_bit/bottom_side = 0
 2:0/0/terrains_peering_bit/left_side = 0
+2:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_h1mva")
 3:0/0 = 0
 3:0/0/texture_origin = Vector2i(0, 16)
 3:0/0/terrain_set = 0
 3:0/0/terrain = 0
 3:0/0/terrains_peering_bit/bottom_side = 0
 3:0/0/terrains_peering_bit/left_side = 0
+3:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_5mw3y")
 4:0/0 = 0
 4:0/0/texture_origin = Vector2i(0, 16)
 4:0/0/terrain_set = 0
@@ -38,6 +324,7 @@ texture_region_size = Vector2i(32, 64)
 4:0/0/terrains_peering_bit/left_side = 0
 4:0/0/terrains_peering_bit/top_left_corner = 0
 4:0/0/terrains_peering_bit/top_side = 0
+4:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_7plig")
 5:0/0 = 0
 5:0/0/texture_origin = Vector2i(0, 16)
 5:0/0/terrain_set = 0
@@ -46,6 +333,7 @@ texture_region_size = Vector2i(32, 64)
 5:0/0/terrains_peering_bit/bottom_right_corner = 0
 5:0/0/terrains_peering_bit/bottom_side = 0
 5:0/0/terrains_peering_bit/left_side = 0
+5:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_l40k2")
 6:0/0 = 0
 6:0/0/texture_origin = Vector2i(0, 16)
 6:0/0/terrain_set = 0
@@ -54,6 +342,7 @@ texture_region_size = Vector2i(32, 64)
 6:0/0/terrains_peering_bit/bottom_side = 0
 6:0/0/terrains_peering_bit/bottom_left_corner = 0
 6:0/0/terrains_peering_bit/left_side = 0
+6:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_vvfhc")
 7:0/0 = 0
 7:0/0/texture_origin = Vector2i(0, 16)
 7:0/0/terrain_set = 0
@@ -63,6 +352,7 @@ texture_region_size = Vector2i(32, 64)
 7:0/0/terrains_peering_bit/left_side = 0
 7:0/0/terrains_peering_bit/top_side = 0
 7:0/0/terrains_peering_bit/top_right_corner = 0
+7:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_v27no")
 8:0/0 = 0
 8:0/0/texture_origin = Vector2i(0, 16)
 8:0/0/terrain_set = 0
@@ -70,6 +360,7 @@ texture_region_size = Vector2i(32, 64)
 8:0/0/terrains_peering_bit/right_side = 0
 8:0/0/terrains_peering_bit/bottom_right_corner = 0
 8:0/0/terrains_peering_bit/bottom_side = 0
+8:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_68l6k")
 9:0/0 = 0
 9:0/0/texture_origin = Vector2i(0, 16)
 9:0/0/terrain_set = 0
@@ -80,6 +371,7 @@ texture_region_size = Vector2i(32, 64)
 9:0/0/terrains_peering_bit/bottom_left_corner = 0
 9:0/0/terrains_peering_bit/left_side = 0
 9:0/0/terrains_peering_bit/top_side = 0
+9:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_iiu0q")
 10:0/0 = 0
 10:0/0/texture_origin = Vector2i(0, 16)
 10:0/0/terrain_set = 0
@@ -89,6 +381,7 @@ texture_region_size = Vector2i(32, 64)
 10:0/0/terrains_peering_bit/bottom_side = 0
 10:0/0/terrains_peering_bit/bottom_left_corner = 0
 10:0/0/terrains_peering_bit/left_side = 0
+10:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_5lfmx")
 11:0/0 = 0
 11:0/0/texture_origin = Vector2i(0, 16)
 11:0/0/terrain_set = 0
@@ -96,12 +389,14 @@ texture_region_size = Vector2i(32, 64)
 11:0/0/terrains_peering_bit/bottom_side = 0
 11:0/0/terrains_peering_bit/bottom_left_corner = 0
 11:0/0/terrains_peering_bit/left_side = 0
+11:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_yien6")
 0:1/0 = 0
 0:1/0/texture_origin = Vector2i(0, 16)
 0:1/0/terrain_set = 0
 0:1/0/terrain = 0
 0:1/0/terrains_peering_bit/bottom_side = 0
 0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_dct1m")
 1:1/0 = 0
 1:1/0/texture_origin = Vector2i(0, 16)
 1:1/0/terrain_set = 0
@@ -109,6 +404,7 @@ texture_region_size = Vector2i(32, 64)
 1:1/0/terrains_peering_bit/right_side = 0
 1:1/0/terrains_peering_bit/bottom_side = 0
 1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_rt6u0")
 2:1/0 = 0
 2:1/0/texture_origin = Vector2i(0, 16)
 2:1/0/terrain_set = 0
@@ -117,6 +413,7 @@ texture_region_size = Vector2i(32, 64)
 2:1/0/terrains_peering_bit/bottom_side = 0
 2:1/0/terrains_peering_bit/left_side = 0
 2:1/0/terrains_peering_bit/top_side = 0
+2:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_p51pj")
 3:1/0 = 0
 3:1/0/texture_origin = Vector2i(0, 16)
 3:1/0/terrain_set = 0
@@ -124,6 +421,7 @@ texture_region_size = Vector2i(32, 64)
 3:1/0/terrains_peering_bit/bottom_side = 0
 3:1/0/terrains_peering_bit/left_side = 0
 3:1/0/terrains_peering_bit/top_side = 0
+3:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_t6vua")
 4:1/0 = 0
 4:1/0/texture_origin = Vector2i(0, 16)
 4:1/0/terrain_set = 0
@@ -132,6 +430,7 @@ texture_region_size = Vector2i(32, 64)
 4:1/0/terrains_peering_bit/bottom_right_corner = 0
 4:1/0/terrains_peering_bit/bottom_side = 0
 4:1/0/terrains_peering_bit/top_side = 0
+4:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_hy2s7")
 5:1/0 = 0
 5:1/0/texture_origin = Vector2i(0, 16)
 5:1/0/terrain_set = 0
@@ -143,6 +442,7 @@ texture_region_size = Vector2i(32, 64)
 5:1/0/terrains_peering_bit/left_side = 0
 5:1/0/terrains_peering_bit/top_side = 0
 5:1/0/terrains_peering_bit/top_right_corner = 0
+5:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_p0ls1")
 6:1/0 = 0
 6:1/0/texture_origin = Vector2i(0, 16)
 6:1/0/terrain_set = 0
@@ -154,6 +454,7 @@ texture_region_size = Vector2i(32, 64)
 6:1/0/terrains_peering_bit/left_side = 0
 6:1/0/terrains_peering_bit/top_left_corner = 0
 6:1/0/terrains_peering_bit/top_side = 0
+6:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_0jc4f")
 7:1/0 = 0
 7:1/0/texture_origin = Vector2i(0, 16)
 7:1/0/terrain_set = 0
@@ -162,6 +463,7 @@ texture_region_size = Vector2i(32, 64)
 7:1/0/terrains_peering_bit/bottom_left_corner = 0
 7:1/0/terrains_peering_bit/left_side = 0
 7:1/0/terrains_peering_bit/top_side = 0
+7:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_cw6xb")
 8:1/0 = 0
 8:1/0/texture_origin = Vector2i(0, 16)
 8:1/0/terrain_set = 0
@@ -171,6 +473,7 @@ texture_region_size = Vector2i(32, 64)
 8:1/0/terrains_peering_bit/bottom_side = 0
 8:1/0/terrains_peering_bit/top_side = 0
 8:1/0/terrains_peering_bit/top_right_corner = 0
+8:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_eud17")
 9:1/0 = 0
 9:1/0/texture_origin = Vector2i(0, 16)
 9:1/0/terrain_set = 0
@@ -181,6 +484,7 @@ texture_region_size = Vector2i(32, 64)
 9:1/0/terrains_peering_bit/left_side = 0
 9:1/0/terrains_peering_bit/top_side = 0
 9:1/0/terrains_peering_bit/top_right_corner = 0
+9:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_qpgiu")
 11:1/0 = 0
 11:1/0/texture_origin = Vector2i(0, 16)
 11:1/0/terrain_set = 0
@@ -191,17 +495,20 @@ texture_region_size = Vector2i(32, 64)
 11:1/0/terrains_peering_bit/left_side = 0
 11:1/0/terrains_peering_bit/top_left_corner = 0
 11:1/0/terrains_peering_bit/top_side = 0
+11:1/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_dg3ic")
 0:2/0 = 0
 0:2/0/texture_origin = Vector2i(0, 16)
 0:2/0/terrain_set = 0
 0:2/0/terrain = 0
 0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_oyjrr")
 1:2/0 = 0
 1:2/0/texture_origin = Vector2i(0, 16)
 1:2/0/terrain_set = 0
 1:2/0/terrain = 0
 1:2/0/terrains_peering_bit/right_side = 0
 1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_koxii")
 2:2/0 = 0
 2:2/0/texture_origin = Vector2i(0, 16)
 2:2/0/terrain_set = 0
@@ -209,12 +516,14 @@ texture_region_size = Vector2i(32, 64)
 2:2/0/terrains_peering_bit/right_side = 0
 2:2/0/terrains_peering_bit/left_side = 0
 2:2/0/terrains_peering_bit/top_side = 0
+2:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_uva2x")
 3:2/0 = 0
 3:2/0/texture_origin = Vector2i(0, 16)
 3:2/0/terrain_set = 0
 3:2/0/terrain = 0
 3:2/0/terrains_peering_bit/left_side = 0
 3:2/0/terrains_peering_bit/top_side = 0
+3:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_ntlru")
 4:2/0 = 0
 4:2/0/texture_origin = Vector2i(0, 16)
 4:2/0/terrain_set = 0
@@ -223,6 +532,7 @@ texture_region_size = Vector2i(32, 64)
 4:2/0/terrains_peering_bit/bottom_side = 0
 4:2/0/terrains_peering_bit/top_side = 0
 4:2/0/terrains_peering_bit/top_right_corner = 0
+4:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_sgm8v")
 5:2/0 = 0
 5:2/0/texture_origin = Vector2i(0, 16)
 5:2/0/terrain_set = 0
@@ -234,6 +544,7 @@ texture_region_size = Vector2i(32, 64)
 5:2/0/terrains_peering_bit/top_left_corner = 0
 5:2/0/terrains_peering_bit/top_side = 0
 5:2/0/terrains_peering_bit/top_right_corner = 0
+5:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_1uvgt")
 6:2/0 = 0
 6:2/0/texture_origin = Vector2i(0, 16)
 6:2/0/terrain_set = 0
@@ -245,6 +556,7 @@ texture_region_size = Vector2i(32, 64)
 6:2/0/terrains_peering_bit/top_left_corner = 0
 6:2/0/terrains_peering_bit/top_side = 0
 6:2/0/terrains_peering_bit/top_right_corner = 0
+6:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_2nw60")
 7:2/0 = 0
 7:2/0/texture_origin = Vector2i(0, 16)
 7:2/0/terrain_set = 0
@@ -253,6 +565,7 @@ texture_region_size = Vector2i(32, 64)
 7:2/0/terrains_peering_bit/left_side = 0
 7:2/0/terrains_peering_bit/top_left_corner = 0
 7:2/0/terrains_peering_bit/top_side = 0
+7:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_7sajt")
 8:2/0 = 0
 8:2/0/texture_origin = Vector2i(0, 16)
 8:2/0/terrain_set = 0
@@ -263,6 +576,7 @@ texture_region_size = Vector2i(32, 64)
 8:2/0/terrains_peering_bit/left_side = 0
 8:2/0/terrains_peering_bit/top_side = 0
 8:2/0/terrains_peering_bit/top_right_corner = 0
+8:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_1v0ia")
 9:2/0 = 0
 9:2/0/texture_origin = Vector2i(0, 16)
 9:2/0/terrain_set = 0
@@ -275,6 +589,7 @@ texture_region_size = Vector2i(32, 64)
 9:2/0/terrains_peering_bit/top_left_corner = 0
 9:2/0/terrains_peering_bit/top_side = 0
 9:2/0/terrains_peering_bit/top_right_corner = 0
+9:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_er8qo")
 10:2/0 = 0
 10:2/0/texture_origin = Vector2i(0, 16)
 10:2/0/terrain_set = 0
@@ -285,6 +600,7 @@ texture_region_size = Vector2i(32, 64)
 10:2/0/terrains_peering_bit/left_side = 0
 10:2/0/terrains_peering_bit/top_left_corner = 0
 10:2/0/terrains_peering_bit/top_side = 0
+10:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_hcwo1")
 11:2/0 = 0
 11:2/0/texture_origin = Vector2i(0, 16)
 11:2/0/terrain_set = 0
@@ -294,26 +610,31 @@ texture_region_size = Vector2i(32, 64)
 11:2/0/terrains_peering_bit/left_side = 0
 11:2/0/terrains_peering_bit/top_left_corner = 0
 11:2/0/terrains_peering_bit/top_side = 0
+11:2/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_v3x0v")
 0:3/0 = 0
 0:3/0/texture_origin = Vector2i(0, 16)
 0:3/0/terrain_set = 0
 0:3/0/terrain = 0
+0:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_0oh5g")
 1:3/0 = 0
 1:3/0/texture_origin = Vector2i(0, 16)
 1:3/0/terrain_set = 0
 1:3/0/terrain = 0
 1:3/0/terrains_peering_bit/right_side = 0
+1:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_8qg00")
 2:3/0 = 0
 2:3/0/texture_origin = Vector2i(0, 16)
 2:3/0/terrain_set = 0
 2:3/0/terrain = 0
 2:3/0/terrains_peering_bit/right_side = 0
 2:3/0/terrains_peering_bit/left_side = 0
+2:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_5uaur")
 3:3/0 = 0
 3:3/0/texture_origin = Vector2i(0, 16)
 3:3/0/terrain_set = 0
 3:3/0/terrain = 0
 3:3/0/terrains_peering_bit/left_side = 0
+3:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_6lppj")
 4:3/0 = 0
 4:3/0/texture_origin = Vector2i(0, 16)
 4:3/0/terrain_set = 0
@@ -323,6 +644,7 @@ texture_region_size = Vector2i(32, 64)
 4:3/0/terrains_peering_bit/bottom_left_corner = 0
 4:3/0/terrains_peering_bit/left_side = 0
 4:3/0/terrains_peering_bit/top_side = 0
+4:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_svyoi")
 5:3/0 = 0
 5:3/0/texture_origin = Vector2i(0, 16)
 5:3/0/terrain_set = 0
@@ -331,6 +653,7 @@ texture_region_size = Vector2i(32, 64)
 5:3/0/terrains_peering_bit/left_side = 0
 5:3/0/terrains_peering_bit/top_side = 0
 5:3/0/terrains_peering_bit/top_right_corner = 0
+5:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_kkscc")
 6:3/0 = 0
 6:3/0/texture_origin = Vector2i(0, 16)
 6:3/0/terrain_set = 0
@@ -339,6 +662,7 @@ texture_region_size = Vector2i(32, 64)
 6:3/0/terrains_peering_bit/left_side = 0
 6:3/0/terrains_peering_bit/top_left_corner = 0
 6:3/0/terrains_peering_bit/top_side = 0
+6:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_w4p0o")
 7:3/0 = 0
 7:3/0/texture_origin = Vector2i(0, 16)
 7:3/0/terrain_set = 0
@@ -348,6 +672,7 @@ texture_region_size = Vector2i(32, 64)
 7:3/0/terrains_peering_bit/bottom_side = 0
 7:3/0/terrains_peering_bit/left_side = 0
 7:3/0/terrains_peering_bit/top_side = 0
+7:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_c60v4")
 8:3/0 = 0
 8:3/0/texture_origin = Vector2i(0, 16)
 8:3/0/terrain_set = 0
@@ -355,6 +680,7 @@ texture_region_size = Vector2i(32, 64)
 8:3/0/terrains_peering_bit/right_side = 0
 8:3/0/terrains_peering_bit/top_side = 0
 8:3/0/terrains_peering_bit/top_right_corner = 0
+8:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_px8tk")
 9:3/0 = 0
 9:3/0/texture_origin = Vector2i(0, 16)
 9:3/0/terrain_set = 0
@@ -364,6 +690,7 @@ texture_region_size = Vector2i(32, 64)
 9:3/0/terrains_peering_bit/top_left_corner = 0
 9:3/0/terrains_peering_bit/top_side = 0
 9:3/0/terrains_peering_bit/top_right_corner = 0
+9:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_litcx")
 10:3/0 = 0
 10:3/0/texture_origin = Vector2i(0, 16)
 10:3/0/terrain_set = 0
@@ -374,6 +701,7 @@ texture_region_size = Vector2i(32, 64)
 10:3/0/terrains_peering_bit/top_left_corner = 0
 10:3/0/terrains_peering_bit/top_side = 0
 10:3/0/terrains_peering_bit/top_right_corner = 0
+10:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_d0vaj")
 11:3/0 = 0
 11:3/0/texture_origin = Vector2i(0, 16)
 11:3/0/terrain_set = 0
@@ -381,10 +709,13 @@ texture_region_size = Vector2i(32, 64)
 11:3/0/terrains_peering_bit/left_side = 0
 11:3/0/terrains_peering_bit/top_left_corner = 0
 11:3/0/terrains_peering_bit/top_side = 0
+11:3/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_tb0bu")
 
 [resource]
 tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
 terrain_set_0/mode = 0
 terrain_set_0/terrain_0/name = "Room"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+navigation_layer_0/layers = 1
 sources/0 = SubResource("TileSetAtlasSource_wl2ns")

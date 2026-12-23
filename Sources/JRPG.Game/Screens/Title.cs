@@ -24,11 +24,13 @@ public partial class Title : Screen
 		_pressSomething.Show();
 		_pressSomethingFlash = _pressSomething.Flash(1.0);
 
-		this.Subscribe<ActionJustPressed>(() => this.Publish(new ChangeScreen { Name = "Field" }));
+		this.Subscribe<AnyActionJustPressed>(() => this.Publish(new ChangeScreen { Name = "Field" }));
 	}
 
 	public override async Task ExitAsync()
 	{
+		await base.ExitAsync();
+
 		_pressSomethingFlash.Stop();
 		_pressSomething.Hide();
 

@@ -22,7 +22,7 @@ public static class CanvasItemExtensions
 		item.Modulate = Colors.White;
 	}
 
-	public static async Task CentreAsync(this CanvasItem item, double duration)
+	public static async Task MoveToCentreAsync(this CanvasItem item, double duration)
 	{
 		var targetY = item.GetViewport().GetVisibleRect().Size.Y / 2;
 

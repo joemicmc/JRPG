@@ -19,4 +19,9 @@ public static class EventBusExtensions
 	{
 		EventBus.Instance.Subscribe<T>(node, handler);
 	}
+
+	public static void UnsubscribeAll(this Node node)
+	{
+		EventBus.Instance.UnsubscribeAll(node);
+	}
 }

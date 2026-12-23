@@ -25,6 +25,12 @@
 		<Content Include="Content\Textures\PressStart.png" />
 		<Content Include="Content\Textures\Splash.png" />
 		<Content Include="Content\Textures\Title.png" />
+		<Content Include="Content\Tilesets\BlobShapesTileMapData.txt" />
+		<Content Include="Content\Tilesets\Dungeon\Dungeon_Character_RoomAtlas.png" />
+		<Content Include="Content\Tilesets\Dungeon\Dungeon_Mask.png" />
+		<Content Include="Content\Tilesets\Dungeon\Dungeon_Mask_RoomAtlas.png" />
+		<Content Include="Content\Tilesets\Dungeon\Dungeon_Tileset.png" />
+		<Content Include="Content\Tilesets\Dungeon\Dungeon_Tileset_RoomAtlas.png" />
 		<Content Include="global.json" />
 		<Content Include="Properties\launchSettings.json" />
 	</ItemGroup>
@@ -34,7 +40,6 @@
 		<None Include="Addons\TilesetPlugin\plugin.cfg" />
 		<None Include="Content\Icons\Scroll.svg" />
 		<None Include="Directory.Build.targets" />
-		<None Include="Entities\World\Actor.tscn" />
 		<None Include="export_presets.cfg" />
 		<None Include="project.godot" />
 	</ItemGroup>

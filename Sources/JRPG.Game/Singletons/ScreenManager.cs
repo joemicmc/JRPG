@@ -7,6 +7,8 @@ namespace JRPG.Game.Singletons;
 
 public partial class ScreenManager : Node
 {
+	private Node _currentScreen;
+
 	public override void _Ready()
 	{
 		this.Subscribe<ChangeScreen>(OnChangeScreen);
@@ -29,9 +31,9 @@ public partial class ScreenManager : Node
 			return;
 		}
 
-		var nextScreen = scene.Instantiate();
 		var tree = GetTree();
-		var previousScreen = tree.CurrentScene;
+
+		var previousScreen = _currentScreen ?? tree.CurrentScene;
 
 		if (previousScreen != null)
 		{
@@ -43,7 +45,8 @@ public partial class ScreenManager : Node
 			previousScreen.QueueFree();
 		}
 
-		tree.Root.AddChild(nextScreen);
-		tree.CurrentScene = nextScreen;
+		_currentScreen = scene.Instantiate();
+		tree.Root.AddChild(_currentScreen);
+		tree.CurrentScene = _currentScreen;
 	}
 }

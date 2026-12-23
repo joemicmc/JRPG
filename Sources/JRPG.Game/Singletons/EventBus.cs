@@ -32,6 +32,14 @@ public partial class EventBus : Node
 		}
 	}
 
+	public void UnsubscribeAll(Node owner)
+	{
+		foreach (var list in _handlers.Values)
+		{
+			list.RemoveAll(subscription => subscription.Owner == owner);
+		}
+	}
+
 	public void Publish<T>(T message)
 	{
 		if (!_handlers.TryGetValue(typeof(T), out var list))
@@ -41,7 +49,6 @@ public partial class EventBus : Node
 
 		list.RemoveAll(IsDisposed);
 
-		// Copy so handlers may subscribe or unsubscribe while being invoked.
 		foreach (var subscription in list.ToArray())
 		{
 			if (IsDisposed(subscription))

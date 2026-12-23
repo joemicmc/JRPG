@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://5d5hujfthohc"]
+
+[ext_resource type="Script" uid="uid://dgmx3y7kq8r2v" path="res://Entities/World/Map.cs" id="1_map"]
+[ext_resource type="TileSet" uid="uid://3cfxsiyf8vd2" path="res://Content/Tilesets/Tileset.tres" id="2_tileset"]
+
+[node name="Map" type="TileMapLayer" unique_id=1616878877]
+tile_set = ExtResource("2_tileset")
+script = ExtResource("1_map")

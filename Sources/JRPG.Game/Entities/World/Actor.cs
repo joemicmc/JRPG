@@ -1,44 +1,45 @@
 using Godot;
+using JRPG.Game.Extensions;
+using JRPG.Game.Messages;
 
 namespace JRPG.Game.Entities.World;
 
-public partial class Actor : CharacterBody2D
+public partial class Actor : Sprite2D
 {
-	private TileMapLayer map;
+	private const string MaskShaderPath = "res://Shaders/Mask.gdshader";
+
+	private Rid navigationMap;
 
 	[Export]
 	public float Speed { get; set; } = 100f;
 
+	[Export]
+	public float Width { get; set; } = 3f;
+
 	public override void _Ready()
 	{
-		map = GetNode<TileMapLayer>("../TileMapLayer");
+		SetProcess(false);
+		this.Subscribe<MapReady>(OnMapReady);
+
+		navigationMap = GetWorld2D().NavigationMap;
 	}
 
-	public override void _PhysicsProcess(double delta)
+	public override void _Process(double delta)
 	{
-		var direction = Input.GetVector("ui_left", "ui_right", "ui_up", "ui_down");
+		var input = Input.GetVector("ui_left", "ui_right", "ui_up", "ui_down");
+		var direction = input.Normalized();
 		var step = direction * Speed * (float)delta;
-
-		// Each axis is checked separately so the actor can slide along blocked edges.
-		var horizontal = GlobalPosition + new Vector2(step.X, 0f);
-		if (IsWalkable(horizontal))
-		{
-			GlobalPosition = horizontal;
-		}
-
-		var vertical = GlobalPosition + new Vector2(0f, step.Y);
-		if (IsWalkable(vertical))
-		{
-			GlobalPosition = vertical;
-		}
+		var target = GlobalPosition + step;
+		GlobalPosition = NavigationServer2D.MapGetClosestPoint(navigationMap, target);
 	}
 
-	private bool IsWalkable(Vector2 globalPosition)
+	private void OnMapReady(MapReady mapReady)
 	{
-		var cell = map.LocalToMap(map.ToLocal(globalPosition));
-		var data = map.GetCellTileData(cell);
-		var polygon = data?.GetNavigationPolygon(0);
-
-		return polygon != null && polygon.GetPolygonCount() > 0;
+		var maskMaterial = new ShaderMaterial { Shader = GD.Load<Shader>(MaskShaderPath) };
+		maskMaterial.SetShaderParameter("mask", mapReady.Mask);
+		maskMaterial.SetShaderParameter("mask_origin", mapReady.MaskOrigin);
+		maskMaterial.SetShaderParameter("mask_size", mapReady.MaskSize);
+		Material = maskMaterial;
+		SetProcess(true);
 	}
 }

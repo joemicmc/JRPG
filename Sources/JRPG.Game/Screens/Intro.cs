@@ -24,7 +24,7 @@ public partial class Intro : Screen
 
 		_splash.Hide();
 
-		await _company.CentreAsync(2.0);
+		await _company.MoveToCentreAsync(2.0);
 
 		this.Publish(new PlaySound { Name = "Success" });
 
